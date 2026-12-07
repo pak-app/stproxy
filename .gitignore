@@ -1,0 +1,31 @@
+build
+mx.scratch
+!.settings
+
+# CMake build directories & compiled binaries
+build/
+cmake-build-*/
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.su
+*.cyclo
+
+# CMake / Ninja generated cache & compile commands
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+
+# IDE & Editor local metadata
+.vscode/
+.idea/
+.settings/
+.cache/
+*.swp
+*~
